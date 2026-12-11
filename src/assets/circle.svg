@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="1088" viewBox="0 0 1088 1088">
+  <g id="Group_41098" data-name="Group 41098" transform="translate(-1315 -35)">
+    <g id="Ellipse_1" data-name="Ellipse 1" transform="translate(1434 154)" fill="none" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="10">
+      <circle cx="425" cy="425" r="425" stroke="none"/>
+      <circle cx="425" cy="425" r="424.5" fill="none"/>
+    </g>
+    <g id="Ellipse_2" data-name="Ellipse 2" transform="translate(1548 268)" fill="none" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="10">
+      <circle cx="311" cy="311" r="311" stroke="none"/>
+      <circle cx="311" cy="311" r="310.5" fill="none"/>
+    </g>
+    <g id="Ellipse_3" data-name="Ellipse 3" transform="translate(1670 390)" fill="none" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="10">
+      <circle cx="189" cy="189" r="189" stroke="none"/>
+      <circle cx="189" cy="189" r="188.5" fill="none"/>
+    </g>
+    <g id="Group_19" data-name="Group 19" transform="translate(50 -51)">
+      <circle id="Ellipse_4" data-name="Ellipse 4" cx="40" cy="40" r="40" transform="translate(1490 268)" fill="#6600eb"/>
+      <text id="ISO_9001" data-name="ISO
+9001" transform="translate(1530 301)" fill="#fff" font-size="18" font-family="Poppins-Regular, Poppins"><tspan x="-14" y="0">ISO</tspan><tspan x="-19" y="27">9001</tspan></text>
+    </g>
+    <g id="Group_20" data-name="Group 20" transform="translate(-61 101)">
+      <circle id="Ellipse_4-2" data-name="Ellipse 4" cx="40" cy="40" r="40" transform="translate(1490 268)" fill="#6600eb"/>
+      <text id="ISO_45001" data-name="ISO
+45001" transform="translate(1530 301)" fill="#fff" font-size="18" font-family="Poppins-Regular, Poppins"><tspan x="-14" y="0">ISO</tspan><tspan x="-25" y="27">45001</tspan></text>
+    </g>
+    <g id="Group_21" data-name="Group 21" transform="translate(-96 272)">
+      <circle id="Ellipse_4-3" data-name="Ellipse 4" cx="40" cy="40" r="40" transform="translate(1490 268)" fill="#6600eb"/>
+      <text id="ISO_27001" data-name="ISO
+27001" transform="translate(1530 301)" fill="#fff" font-size="18" font-family="Poppins-Regular, Poppins"><tspan x="-14" y="0">ISO</tspan><tspan x="-24" y="27">27001</tspan></text>
+    </g>
+    <g id="Group_22" data-name="Group 22" transform="translate(-61 452)">
+      <circle id="Ellipse_4-4" data-name="Ellipse 4" cx="40" cy="40" r="40" transform="translate(1490 268)" fill="#6600eb"/>
+      <text id="ISO_14001" data-name="ISO
+14001" transform="translate(1530 301)" fill="#fff" font-size="18" font-family="Poppins-Regular, Poppins"><tspan x="-14" y="0">ISO</tspan><tspan x="-22" y="27">14001</tspan></text>
+    </g>
+    <g id="Group_23" data-name="Group 23" transform="translate(50 592)">
+      <circle id="Ellipse_4-5" data-name="Ellipse 4" cx="40" cy="40" r="40" transform="translate(1490 268)" fill="#6600eb"/>
+      <text id="SOC2" transform="translate(1530 315)" fill="#fff" font-size="18" font-family="Poppins-Regular, Poppins"><tspan x="-24" y="0">SOC2</tspan></text>
+    </g>
+    <g id="Ellipse_6" data-name="Ellipse 6" transform="translate(1315 35)" fill="none" stroke="#d4d4d4" stroke-width="1" stroke-dasharray="10">
+      <circle cx="544" cy="544" r="544" stroke="none"/>
+      <circle cx="544" cy="544" r="543.5" fill="none"/>
+    </g>
+  </g>
+</svg>

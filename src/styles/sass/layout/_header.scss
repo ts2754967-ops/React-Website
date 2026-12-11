@@ -1,0 +1,23 @@
+//Header Content Here
+
+.header {
+    // position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+    background-color: #ffffffcf;
+
+    .navbar-nav {
+        li {
+            margin-left: 50px;
+
+            &:first-child {
+                margin-left: 0;
+            }
+        }
+    }
+
+    .navitems {
+        background-color: transparent !important;
+    }
+}
