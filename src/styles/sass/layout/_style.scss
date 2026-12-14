@@ -81,19 +81,26 @@ nav.navbar {
     width: 100%;
 
     .navbar-collapse {
-        flex-basis: 100%;
-        flex-grow: 1;
-        align-items: center;
-        position: absolute;
-        top: 75px;
-        width: 100%;
-        background-color: #fff;
+
+
+        @include breakpoint (ipad) {
+            flex-basis: 100%;
+            flex-grow: 1;
+            align-items: center;
+            position: absolute;
+            top: 75px;
+            width: 100%;
+            background-color: #fff;
+        }
 
         ul.navbar-nav {
             --bs-scroll-height: auto !important;
             padding: 0 20px;
-            li{
-                margin-left: 0;
+
+            @include breakpoint (ipad) {
+                li {
+                    margin-left: 0;
+                }
             }
         }
     }
