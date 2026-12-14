@@ -1,6 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./App.css";
 import "./styles/sass/main.scss";
+import { library } from "@fortawesome/fontawesome-svg-core";
+import { faPhone, faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ContactForm from './components/ContactForm';
@@ -9,7 +11,7 @@ import About from "./Pages/About";
 import Contact from "./Pages/contact";
 import Footer from "./components/Footer";
 
-
+library.add(faPhone, faArrowUpRightFromSquare);
 
 export default function App() {
   return (

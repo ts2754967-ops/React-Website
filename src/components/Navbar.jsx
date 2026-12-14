@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import logo from '../assets/react.svg';
+// import logo from '../assets/react.svg';
 export default function Navbar() {
 
 
@@ -7,10 +7,23 @@ export default function Navbar() {
   return (
     <header className="navbar header">
       <div className="container">
-        <nav className="navbar navbar-expand-lg navbar-light">
+        <nav className="navbar navbar-expand-lg">
           <NavLink className="navbar-brand" to="/">
-            <img src={logo} alt="Logo" height="40" />
+            {/* <img src={logo} alt="Logo" height="40" /> */}
+            Tarandeep Singh
           </NavLink>
+
+          <button
+            className="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span className="navbar-toggler-icon" />
+          </button>
 
           <div className="collapse navbar-collapse" id="navbarScroll">
             <ul

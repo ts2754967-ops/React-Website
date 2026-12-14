@@ -20,7 +20,7 @@ export default function ContactForm() {
     }
 
     if (!name.trim() || !email.trim()) {
-      setError("Naam aur email dono bharna zaroori hai.");
+      setError("Please enter both your name and email address.");
       return;
     }
 
@@ -35,7 +35,7 @@ export default function ContactForm() {
         },
         body: JSON.stringify({
           access_key: cleanKey,
-          subject: `📩 Naya Contact Request – ${name.trim()}`,
+          subject: `📩 New Contact Form Submission – ${name.trim()}`,
           from_name: "My React App – Contact Form",
           replyto: email.trim(),
           "👤 Naam": name.trim(),
@@ -45,19 +45,19 @@ export default function ContactForm() {
             timeStyle: "short",
           }),
           "🌐 Page": window.location.href,
-          "📝 Request": "Is user ne updates ke liye form bhara hai.",
+          "📝 Request": "This user has submitted the form for updates",
         }),
       });
 
       const data = await response.json();
 
       if (!response.ok || !data.success) {
-        throw new Error(data.message || "Mail bhejne mein problem aayi.");
+        throw new Error(data.message || "Failed to send email");
       }
 
       setSubmitted(true);
     } catch (err) {
-      setError(err.message || "Network error. Dobara try karein.");
+      setError(err.message || "Network error. Please try again");
     } finally {
       setSending(false);
     }
@@ -73,7 +73,7 @@ export default function ContactForm() {
             <p>Success</p>
             <button
               type="button"
-              className="cta-btn"
+              className="cta-btn btn"
               onClick={() => {
                 setSubmitted(false);
                 setName("");
@@ -81,7 +81,7 @@ export default function ContactForm() {
                 setError("");
               }}
             >
-              Naya Form Bharo
+              Fill a new form
             </button>
           </div>
         ) : (
@@ -102,7 +102,7 @@ export default function ContactForm() {
             />
             {error && <p className="form-error">{error}</p>}
             <button type="submit" className="cta-btn btn" disabled={sending}>
-              {sending ? "Bhej rahe hain..." : "Submit"}
+              {sending ? "Sending..." : "Submit"}
             </button>
           </form>
         )}

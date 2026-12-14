@@ -8,6 +8,11 @@
     background-color: #ffffffcf;
 
     .navbar-nav {
+
+        .dropdown-menu li {
+            margin-left: 0px;
+        }
+
         li {
             margin-left: 50px;
 

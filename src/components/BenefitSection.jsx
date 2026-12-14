@@ -1,81 +1,104 @@
-import icn1 from "../assets/icn-2.svg";
-import icn2 from "../assets/icn-2.svg";
-import icn3 from "../assets/icn-3.svg";
-import icn4 from "../assets/icn-4.svg";
-import icn5 from "../assets/icn-.png";
-import icn6 from "../assets/icn-6.svg";
-import icn7 from "../assets/icn-7.svg";
+import { library } from "@fortawesome/fontawesome-svg-core";
+import { faMobileScreenButton } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPhone,
+  faArrowUpRightFromSquare,
+  faRuler,
+  faMobileScreen,
+  faCode,
+  faGlobe,
+  faLayerGroup,
+  faAtom,
+  faPenNib,
+  faWandMagicSparkles,
+} from "@fortawesome/free-solid-svg-icons";
+
+library.add(
+  faPhone,
+  faArrowUpRightFromSquare,
+  faRuler,
+  faMobileScreen,
+  faCode,
+  faGlobe,
+  faLayerGroup,
+  faAtom,
+  faPenNib,
+  faWandMagicSparkles
+);
+
+
 
 const defaultBenefits = [
   {
     id: 1,
-    icon: icn1,
-    title: "Compliance Implementation",
+    icon: ["fas", "ruler"],
+    title: "UI / Visual Design",
     description:
-      "In an ever-evolving regulatory landscape, navigating the complexities",
+      "Crafting clean, modern interfaces with clear visual hierarchy, balanced spacing, and consistent typography.",
     link: "#",
   },
   {
     id: 2,
-    icon: icn2,
-    title: "Gap Analysis",
+    icon: faMobileScreenButton,
+    title: "Responsive Web Design",
     description:
-      "Navigating the path to organizational excellence requires a keen understanding",
+      "Building fluid layouts that adapt smoothly across desktop, tablet, and mobile screens without layout shifts.",
     link: "#",
   },
   {
     id: 3,
-    icon: icn3,
-    title: "Performance Evaluation",
+    icon: ["fas", "code"],
+    title: "Figma to Code (Sass / CSS)",
     description:
-      "In the pursuit of organizational success, understanding and optimizing",
+      "Turning Figma designs into clean, pixel-accurate, and maintainable front-end styles ready for modern apps.",
     link: "#",
   },
   {
     id: 4,
-    icon: icn4,
-    title: "Recruitment Services",
+    icon: ["fas", "globe"],
+    title: "WordPress Builders",
     description:
-      "At Axipro, we pride ourselves on delivering tailored and comprehensive",
+      "Building and customizing responsive WordPress sites using visual page builders with clean layout structure.",
     link: "#",
   },
   {
     id: 5,
-    icon: icn5,
-    title: "Vulnerability Assessment & Penetration Testing",
+    icon: ["fas", "layer-group"],
+    title: "Wix, Squarespace & Webflow",
     description:
-      "In the digital age, safeguarding your organization's assets from cyber threats",
+      "Designing and launching tailored sites on Wix, Squarespace, and Webflow with smooth responsiveness and polish.",
     link: "#",
   },
   {
     id: 6,
-    icon: icn6,
-    title: "Certification",
+    icon: ["fas", "atom"],
+    title: "React Beginner UI",
     description:
-      "At Axipro, we offer a comprehensive range of certification services",
+      "Structuring reusable React components, clean props, and interactive UI states for modern front-end apps.",
     link: "#",
   },
   {
     id: 7,
-    icon: icn7,
-    title: "Internal Audit",
+    icon: ["fas", "pen-nib"],
+    title: "Adobe Photoshop & Illustrator",
     description:
-      "In the dynamic landscape of modern business, maintaining rigorous internal",
+      "Creating and exporting crisp graphics, banners, icons, and visual assets tailored for web interfaces.",
     link: "#",
   },
   {
     id: 8,
-    icon: icn3,
-    title: "Internal Audit",
+    icon: ["fas", "wand-magic-sparkles"],
+    title: "AI Tools & MCP (Claude & Gemini)",
     description:
-      "In the dynamic landscape of modern business, maintaining rigorous internal",
+      "Accelerating design and front-end workflows using AI assistants and MCP integrations with Claude and Gemini.",
     link: "#",
   },
 ];
 
 export default function BenefitSection({
-  heading = "How You Benefit From Our Services",
-  subtext = "Your business goals and needs — and the risks you’re facing — are unique. Your situation is different from competitors even though you provide similar products or services. Axipro truly understands this. So, when we’re strategizing for you, we are putting ourselves in your shoes- and providing you with tailored and customized solutions- for your specific needs.",
+  heading = "How You Benefit From My Design Services",
+  subtext = "Every product, brand, and user journey has unique goals and visual challenges. Even when products look similar on the surface, the right interface makes all the difference. I tailor every layout, component, and responsive detail to fit your brand and engage your users.",
   items = defaultBenefits,
   linkText = "Read More",
 }) {
@@ -92,7 +115,7 @@ export default function BenefitSection({
             <div className="inner-grid" key={item.id}>
               <div className="inner">
                 <figure>
-                  <img src={item.icon} alt="icn" />
+                  <FontAwesomeIcon icon={item.icon} />
                 </figure>
 
                 <h5>{item.title}</h5>

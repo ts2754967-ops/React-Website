@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.cdnfonts.com/css/sofia-pro?styles=17636,17637,17630,17640,17631,17641,17632,17633,17634,17635,17638,17639,17628,17629,17626,17627');
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Uncial+Antiqua&display=swap');
 
 html {
     font-size: rem(16px);
@@ -29,7 +28,7 @@ h6 {
 
 h1 {
     font-size: rem(60px);
-    font-family: $sans-serif-sofia;
+    font-family: $sans-serif;
     font-weight: 700;
 
     @include breakpoint(desktop) {
@@ -38,6 +37,19 @@ h1 {
 
     @include breakpoint(normal) {
         font-size: 36px;
+    }
+
+    span {
+        font-size: rem(60px);
+        color: $color-secondary;
+
+        @include breakpoint(desktop) {
+            font-size: 48px;
+        }
+
+        @include breakpoint(normal) {
+            font-size: 36px;
+        }
     }
 }
 
@@ -57,7 +69,7 @@ h2 {
 
 h3 {
     font-size: rem(55px);
-    font-family: $sans-serif-sofia;
+    font-family: $sans-serif;
     font-weight: 700;
 
     @include breakpoint(desktop) {
@@ -71,7 +83,7 @@ h3 {
 
 h4 {
     font-size: rem(35px);
-    font-family: $sans-serif-sofia;
+    font-family: $sans-serif;
     font-weight: 700;
 
     @include breakpoint(desktop) {
@@ -84,7 +96,9 @@ h4 {
 }
 
 h5 {
-    font-size: rem(25px);
+    font-size: rem(22px);
+    font-family: $sans-serif;
+    font-weight: 500;
     line-height: 1.2;
 
     @include breakpoint(desktop) {
